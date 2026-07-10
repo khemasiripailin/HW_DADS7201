@@ -1,0 +1,6 @@
+streamlit>=1.32
+pandas>=2.0
+requests>=2.31
+pyvis>=0.3.2
+neo4j>=5.20
+matplotlib>=3.8
